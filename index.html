@@ -1,124 +1,225 @@
-<!DOCTYPE HTML>
-<!--
-	Massively by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>Fawad Ahmed</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
-		<div id="wrapper" class="fade-in">
-			<div id="intro">
-				<h1>Fawad Ahmed</h1>
-				<p>As a seasoned BI Analyst with extensive experience in managing data warehousing and BI needs, I specialize in transforming data into actionable insights. My expertise spans large databases and data warehouses, robust ETL pipelines, batch jobs, ad hoc reporting, and dashboards that drive strategic decisions.</p>
-				<ul class="actions"><li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li></ul>
-			</div>
-			<header id="header"><a href="index.html" class="logo">Fawad Ahmed</a></header>
-			<div id="main">
-				<article class="post-featured">
-					<header>
-						<h2>Projects</h2>
-						<p>Selected projects using SQL Server, Jupyter Notebook, Power BI, Python and related libraries. Demonstrations use open, hypothetical, or synthetic data where applicable to protect client information.</p>
-						<ol style="text-align: left;">
-							<li>Azure ML Synthetic Pipeline Demo</li>
-							<li>SSIS PowerShell Configuration Demo</li>
-							<li>SQL Server warehouse migration validation</li>
-							<li>Website availability checker</li>
-							<li>GenAI Integration with JIRA/Confluence</li>
-							<li>Geospatial Data Analysis using Power BI</li>
-							<li>NCDB Data Analysis using Power BI</li>
-							<li>Q&amp;A Chatbot using LLM</li>
-							<li>Data Analysis in Jupyter Notebook</li>
-							<li>Data Analysis in SQL Server</li>
-							<li>Outliers detection using Z-score in Python</li>
-						</ol>
-					</header>
-				</article>
-				<section>
-					<article style="width: 100%;">
-						<header><h2>1. Azure ML Synthetic Pipeline Demo</h2></header>
-						<p>A reproducible synthetic data preparation and scoring workflow inspired by Azure Machine Learning pipeline concepts. The project validates 600 fixed-seed synthetic records, excludes deliberate invalid rows, applies train-only median imputation and scaling, reduces features with PCA, fits logistic regression on held-out records, and computes PCA reconstruction diagnostics. Outputs retain record identity and include data-quality, scoring, audit, and run-summary files. Azure object storage and cloud services are not connected.</p>
-						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Azure%20ML%20Synthetic%20Pipeline%20Demo" class="button">View the project</a></li></ul>
-					</article>
-					<article style="width: 100%;">
-						<header><h2>2. SSIS PowerShell Configuration Demo</h2></header>
-						<p>A sanitized, local-only PowerShell demonstration for processing SSIS project and package parameters and connection managers across DEV, SYST, UAT, and PROD configurations. Highlights include validating environment mappings before changes, dry-run planning by default, explicit apply to fictional local XML, and masked environment reports. The sample values and XML are fictional; it does not connect to SSISDB, deploy projects, or use production configuration.</p>
-						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/SSIS%20PowerShell%20Configuration%20Demo" class="button">View the project</a></li></ul>
-					</article>
-					<article style="width: 100%;">
-						<header><h2>3. SQL Server Warehouse Migration Validation</h2></header>
-						<p>A migration-validation case study and reproducible synthetic reconciliation demo. Highlights include comparing source and target snapshots by row counts, business-key coverage, duplicates, nulls, and field values; tracking CDC-style insert, update, and delete events; and producing reason-coded exceptions for review. The professional context describes collaborative migration support; the public demo uses invented data and is not production code or a representation of employer-system results.</p>
-						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/SQL%20Server%20Warehouse%20Migration%20Validation" class="button">View the project</a></li></ul>
-					</article>
-					<article style="width: 100%;">
-						<header><h2>4. Website Availability Checker</h2></header>
-						<p>A configurable, one-shot Python utility that checks selected public endpoints with bounded timeouts. Highlights include category or check-ID filters, UP/DOWN/ERROR status summaries, elapsed-time and HTTP-code reporting, optional JSON output, and mocked tests that make no network requests. This sanitized demo does not continuously poll or access private services.</p>
-						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Website%20Availability%20Checker" class="button">View the project</a></li></ul>
-					</article>
-					<article style="width: 100%;">
-						<header><h2>5. GenAI Integration with JIRA/Confluence</h2></header>
-						<a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/GenAI%20integration%20with%20Confluence" class="image fit"><img src="images/genai.JPG" alt="" /></a>
-						<p>This project demonstrates integrating OpenAI GPT models with Atlassian Confluence using a Streamlit UI. Users can query existing documentation, generate content from prompts, and publish generated content to Confluence pages.</p>
-						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/GenAI%20integration%20with%20Confluence" class="button">View the project</a></li></ul>
-					</article>
-					<article style="width: 100%;">
-						<header><h2>6. Geospatial Data Analysis</h2></header>
-						<a href="https://app.powerbi.com/view?r=eyJrIjoiODhhNDMzNTAtNDA0Mi00NzY1LTgwMmQtMTdhYjU4ZTE1ZWUxIiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" class="image fit"><img src="images/Playground.JPG" alt="" /></a>
-						<p>This Power BI demo maps Edmonton playgrounds and lets users compare locations within a selected distance of points of interest across zones.</p>
-						<ul class="actions special"><li><a href="https://app.powerbi.com/view?r=eyJrIjoiODhhNDMzNTAtNDA0Mi00NzY1LTgwMmQtMTdhYjU4ZTE1ZWUxIiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" class="button">View the Dashboard</a></li></ul>
-					</article>
-					<article style="width: 100%;">
-						<header><h2>7. NCDB Collisions Analysis — Power BI Dashboard</h2></header>
-						<a href="https://app.powerbi.com/view?r=eyJrIjoiNjg4ZTc2YjItMzU4OS00NWU3LTgyZDItOTEwMTBjMjUwMzI4IiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" class="image fit"><img src="images/NCDB.JPG" alt="" /></a>
-						<p>This dashboard analyzes Canada's open National Collision Database, covering police-reported collisions involving fatalities or injuries.</p>
-						<ul class="actions special"><li><a href="https://app.powerbi.com/view?r=eyJrIjoiNjg4ZTc2YjItMzU4OS00NWU3LTgyZDItOTEwMTBjMjUwMzI4IiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" class="button">View the Dashboard</a></li></ul>
-					</article>
-					<article style="width: 100%;">
-						<header><h2>8. Q&amp;A Chatbot using LLM</h2></header>
-						<a href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Langchain/Question_Langchain.ipynb" class="image fit"><img src="images/pic07.JPG" alt="" /></a>
-						<p>A basic Python demo using open-source language models, LangChain, Hugging Face, and Transformers to answer questions about a personal document.</p>
-						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Langchain/Question_Langchain.ipynb" class="button">View the project</a></li></ul>
-					</article>
-					<article style="width: 100%;">
-						<header><h2>9. Data Analysis in Jupyter Notebook</h2></header>
-						<a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/National%20Collision%20Database_Analysis" class="image fit"><img src="images/pic04.JPG" alt="" /></a>
-						<p>Exploratory analysis of the NCDB dataset in Jupyter Notebook, supporting the Power BI dashboard project.</p>
-						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/National%20Collision%20Database_Analysis" class="button">View the project</a></li></ul>
-					</article>
-					<article style="width: 100%;">
-						<header><h2>10. Data Analysis in SQL Server</h2></header>
-						<a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Data%20Analysis%20Using%20SQL%20Server" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
-						<p>Analysis of the NCDB dataset in SQL Server, also used to create the Power BI dashboard.</p>
-						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Data%20Analysis%20Using%20SQL%20Server" class="button">View the project</a></li></ul>
-					</article>
-					<article style="width: 100%;">
-						<header><h2>11. Outliers detection using Z-score in Python</h2></header>
-						<a href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Detecting%20outliers%20using%20Z-Score/DetectingOutliers.ipynb" class="image fit"><img src="images/pic06.JPG" alt="" /></a>
-						<p>A Python demonstration using synthetic sales data to flag unusually high or low values with Z-scores after data loading.</p>
-						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Detecting%20outliers%20using%20Z-Score/DetectingOutliers.ipynb" class="button">View the project</a></li></ul>
-					</article>
-				</section>
-			</div>
-			<footer id="footer">
-				<section class="split contact">
-					<section class="alt"><h3>Address</h3><p>Edmonton, AB</p></section>
-					<section><h3>Phone</h3><p>(403) 690-1657</p></section>
-					<section><h3>Email</h3><p><a href="mailto:fawad.ah@outlook.com">fawad.ah@outlook.com</a></p></section>
-				</section>
-			</footer>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="theme-color" content="#101d2b" />
+	<meta name="description" content="Fawad Ahmed — senior data and BI professional focused on data warehousing, analytics, and trusted reporting." />
+	<title>Fawad Ahmed | Senior Data &amp; BI Professional</title>
+	<style>
+		:root {
+			color-scheme: light;
+			--ink: #172635;
+			--muted: #627181;
+			--navy: #101d2b;
+			--navy-soft: #1b2d3e;
+			--teal: #167c80;
+			--teal-light: #dcefee;
+			--gold: #d2a967;
+			--paper: #f5f7f8;
+			--white: #ffffff;
+			--line: #e1e7eb;
+			--shadow: 0 18px 48px rgba(16, 29, 43, .08);
+		}
+		* { box-sizing: border-box; }
+		html { scroll-behavior: smooth; }
+		body {
+			margin: 0;
+			background: var(--paper);
+			color: var(--ink);
+			font-family: Inter, "Segoe UI", Arial, sans-serif;
+			font-size: 16px;
+			line-height: 1.7;
+			-webkit-font-smoothing: antialiased;
+		}
+		a { color: inherit; }
+		.skip-link { position: absolute; left: -9999px; top: 0; z-index: 20; padding: .7rem 1rem; background: white; color: var(--ink); }
+		.skip-link:focus { left: 1rem; top: 1rem; }
+		.site-header { background: var(--navy); color: var(--white); }
+		.nav-wrap, .hero, .content, .footer-inner { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
+		.nav-wrap { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
+		.brand { color: var(--white); text-decoration: none; font-weight: 750; letter-spacing: -.025em; font-size: 1.05rem; }
+		.brand span { color: #8ed0ca; font-weight: 500; }
+		.nav-links { display: flex; gap: 1.7rem; align-items: center; }
+		.nav-links a { color: #d7e0e7; text-decoration: none; font-size: .88rem; font-weight: 600; }
+		.nav-links a:hover, .nav-links a:focus-visible { color: #9cdbd4; }
+		.hero { padding: 82px 0 92px; }
+		.eyebrow { margin: 0 0 1.1rem; color: #9cdbd4; font-size: .76rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
+		.hero h1 { max-width: 820px; margin: 0; color: var(--white); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.7rem, 6vw, 5.2rem); font-weight: 500; letter-spacing: -.045em; line-height: 1.06; }
+		.hero-copy { max-width: 760px; margin: 1.5rem 0 0; color: #cfdae2; font-size: clamp(1.02rem, 2vw, 1.2rem); }
+		.hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .9rem; margin-top: 2rem; }
+		.button { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; padding: .68rem 1.15rem; border: 1px solid transparent; border-radius: 4px; background: #8ed0ca; color: #10232e; text-decoration: none; font-size: .88rem; font-weight: 750; transition: transform .18s ease, background .18s ease; }
+		.button:hover { transform: translateY(-2px); background: #a7e0da; }
+		.button.secondary { border-color: #607487; background: transparent; color: var(--white); }
+		.button.secondary:hover { border-color: #9cdbd4; background: rgba(255,255,255,.06); }
+		.hero-note { margin: 0; color: #adbdc9; font-size: .84rem; }
+		.content { padding: 66px 0 80px; }
+		.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2rem; }
+		.section-kicker { margin: 0 0 .45rem; color: var(--teal); font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
+		h2 { margin: 0; color: var(--ink); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; letter-spacing: -.035em; line-height: 1.15; }
+		.section-intro { max-width: 450px; margin: 0; color: var(--muted); font-size: .96rem; }
+		.expertise { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; overflow: hidden; margin: 0 0 62px; border: 1px solid var(--line); border-radius: 6px; background: var(--line); }
+		.expertise div { padding: 1.2rem 1.3rem; background: var(--white); }
+		.expertise strong { display: block; color: var(--ink); font-size: .91rem; }
+		.expertise span { display: block; margin-top: .2rem; color: var(--muted); font-size: .78rem; }
+		.projects-heading { margin-bottom: 1.4rem; }
+		.project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.15rem; }
+		.project-card { min-width: 0; overflow: hidden; border: 1px solid var(--line); border-radius: 6px; background: var(--white); box-shadow: 0 6px 20px rgba(16,29,43,.035); transition: transform .2s ease, box-shadow .2s ease; }
+		.project-card:hover { transform: translateY(-3px); box-shadow: var(--shadow); }
+		.project-card.featured { grid-column: span 2; border-top: 3px solid var(--teal); }
+		.project-card-body { padding: 1.5rem 1.55rem 1.45rem; }
+		.project-type { margin: 0 0 .5rem; color: var(--teal); font-size: .7rem; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+		.project-card h3 { margin: 0; color: var(--ink); font-family: Georgia, "Times New Roman", serif; font-size: 1.45rem; font-weight: 600; letter-spacing: -.025em; line-height: 1.25; }
+		.project-card p.description { margin: .8rem 0 1.1rem; color: #526170; font-size: .91rem; }
+		.project-link { display: inline-flex; align-items: center; gap: .45rem; color: var(--teal); text-decoration: none; font-size: .84rem; font-weight: 800; }
+		.project-link::after { content: "→"; transition: transform .18s ease; }
+		.project-link:hover::after { transform: translateX(4px); }
+		.project-image { display: block; width: 100%; height: 190px; object-fit: cover; background: #e8edef; }
+		.project-image-link { display: block; overflow: hidden; }
+		.project-image-link img { transition: transform .3s ease; }
+		.project-card:hover .project-image-link img { transform: scale(1.025); }
+		.about { display: grid; grid-template-columns: .8fr 1.2fr; gap: 3rem; margin-top: 72px; padding: 2.2rem; border-radius: 6px; background: #eaf0f2; }
+		.about h2 { font-size: 2rem; }
+		.about p { margin: 0; color: #536474; }
+		.site-footer { background: var(--navy); color: #d3dde5; }
+		.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 27px 0; }
+		.footer-inner p { margin: 0; font-size: .85rem; }
+		.footer-inner a { color: #9cdbd4; text-decoration: none; font-weight: 650; }
+		:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+		@media (max-width: 760px) {
+			.nav-wrap, .hero, .content, .footer-inner { width: min(100% - 36px, 600px); }
+			.nav-wrap { min-height: 70px; }
+			.nav-links { gap: .85rem; }
+			.nav-links a { font-size: .79rem; }
+			.hero { padding: 66px 0 72px; }
+			.content { padding: 52px 0 60px; }
+			.section-heading { display: block; }
+			.section-intro { margin-top: .8rem; }
+			.expertise { grid-template-columns: repeat(2, 1fr); margin-bottom: 48px; }
+			.project-grid { grid-template-columns: 1fr; }
+			.project-card.featured { grid-column: auto; }
+			.about { grid-template-columns: 1fr; gap: 1rem; margin-top: 54px; padding: 1.5rem; }
+		}
+		@media (max-width: 460px) {
+			.nav-wrap { align-items: flex-start; flex-direction: column; justify-content: center; gap: .3rem; padding: .75rem 0; }
+			.nav-links { width: 100%; justify-content: space-between; }
+			.hero { padding-top: 52px; }
+			.expertise div { padding: 1rem; }
+			.project-card-body { padding: 1.25rem; }
+			.footer-inner { align-items: flex-start; flex-direction: column; }
+		}
+		@media (prefers-reduced-motion: reduce) {
+			html { scroll-behavior: auto; }
+			*, *::before, *::after { transition-duration: .01ms !important; }
+		}
+	</style>
+</head>
+<body>
+	<a class="skip-link" href="#main">Skip to content</a>
+	<header class="site-header" id="top">
+		<div class="nav-wrap">
+			<a class="brand" href="#top">Fawad Ahmed <span>/ Data &amp; BI</span></a>
+			<nav class="nav-links" aria-label="Main navigation">
+				<a href="#expertise">Expertise</a>
+				<a href="#projects">Selected work</a>
+				<a href="#about">Profile</a>
+				<a href="#contact">Contact</a>
+			</nav>
 		</div>
-		<script src="assets/js/jquery.min.js"></script>
-		<script src="assets/js/jquery.scrollex.min.js"></script>
-		<script src="assets/js/jquery.scrolly.min.js"></script>
-		<script src="assets/js/browser.min.js"></script>
-		<script src="assets/js/breakpoints.min.js"></script>
-		<script src="assets/js/util.js"></script>
-		<script src="assets/js/main.js"></script>
-	</body>
+		<div class="hero">
+			<p class="eyebrow">Senior Data &amp; Business Intelligence Professional</p>
+			<h1>Building trusted data foundations for better decisions.</h1>
+			<p class="hero-copy">I work across data warehousing, ETL, analytics, and reporting—helping teams turn complex data into dependable information. My portfolio brings together practical demonstrations and case studies in BI, data quality, automation, and applied machine learning.</p>
+			<div class="hero-actions">
+				<a class="button" href="#projects">Explore selected work</a>
+				<a class="button secondary" href="mailto:fawad.ah@outlook.com">Get in touch</a>
+			</div>
+		</div>
+	</header>
+
+	<main class="content" id="main">
+		<section id="expertise" aria-labelledby="expertise-title">
+			<div class="section-heading">
+				<div><p class="section-kicker">What I bring</p><h2 id="expertise-title">From data platform to insight</h2></div>
+				<p class="section-intro">A practical, end-to-end perspective: understand the data, make the process reliable, and deliver results people can use.</p>
+			</div>
+			<div class="expertise">
+				<div><strong>Data warehousing</strong><span>SQL Server · dimensional data · migration support</span></div>
+				<div><strong>ETL &amp; automation</strong><span>Data movement · scheduled processing · PowerShell</span></div>
+				<div><strong>Business intelligence</strong><span>Power BI · reporting · decision support</span></div>
+				<div><strong>Analytics &amp; quality</strong><span>Python · validation · reproducible workflows</span></div>
+			</div>
+		</section>
+
+		<section id="projects" aria-labelledby="projects-title">
+			<div class="section-heading projects-heading">
+				<div><p class="section-kicker">Portfolio</p><h2 id="projects-title">Selected work</h2></div>
+				<p class="section-intro">Examples of data engineering, operational automation, analytics, and reporting. Project cards are linked to their source material.</p>
+			</div>
+			<div class="project-grid">
+				<article class="project-card featured">
+					<div class="project-card-body"><p class="project-type">Machine learning · Synthetic demonstration</p><h3>1. Azure ML Synthetic Pipeline Demo</h3>
+						<p class="description">A reproducible synthetic data preparation and scoring workflow inspired by Azure Machine Learning pipeline concepts. It validates 600 fixed-seed synthetic records, separates invalid rows, applies train-only imputation and scaling, uses PCA and logistic regression for demonstration scoring, and computes reconstruction diagnostics. Outputs retain record identity and include quality and run summaries. The workflow writes locally; it does not connect to Azure or cloud storage.</p>
+						<a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Azure%20ML%20Synthetic%20Pipeline%20Demo">Explore the project</a>
+					</div>
+				</article>
+				<article class="project-card featured">
+					<div class="project-card-body"><p class="project-type">Data integration · PowerShell</p><h3>2. SSIS PowerShell Configuration Demo</h3>
+						<p class="description">A sanitized, local-only demonstration for processing SSIS project and package parameters and connection managers across DEV, SYST, UAT, and PROD configurations. Includes pre-validation of environment mappings, dry-run planning by default, explicit apply to fictional local XML, and masked environment reports. It does not connect to SSISDB or deploy projects.</p>
+						<a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/SSIS%20PowerShell%20Configuration%20Demo">Explore the project</a>
+					</div>
+				</article>
+				<article class="project-card featured">
+					<div class="project-card-body"><p class="project-type">Data quality · Migration validation</p><h3>3. SQL Server Warehouse Migration Validation</h3>
+						<p class="description">A case study of collaborative migration support, paired with a reproducible synthetic reconciliation demo. The example compares source and target snapshots by row counts, business-key coverage, duplicates, nulls, and field values; tracks CDC-style event types; and produces reason-coded exceptions. Its invented data is for demonstration only and does not represent production or employer-system results.</p>
+						<a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/SQL%20Server%20Warehouse%20Migration%20Validation">Explore the project</a>
+					</div>
+				</article>
+				<article class="project-card featured">
+					<div class="project-card-body"><p class="project-type">Python · Operational monitoring</p><h3>4. Website Availability Checker</h3>
+						<p class="description">A configurable, one-shot Python utility that checks selected public endpoints with bounded timeouts. Supports category or check-ID filters, UP/DOWN/ERROR status summaries, elapsed-time and HTTP-code reporting, optional JSON output, and mocked tests that make no network requests. This sanitized demo does not continuously poll or access private services.</p>
+						<a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Website%20Availability%20Checker">Explore the project</a>
+					</div>
+				</article>
+				<article class="project-card">
+					<a class="project-image-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/GenAI%20integration%20with%20Confluence" aria-label="Open GenAI Integration with JIRA/Confluence project"><img class="project-image" src="images/genai.JPG" alt="Project preview for GenAI integration" loading="lazy" /></a>
+					<div class="project-card-body"><p class="project-type">Generative AI · Knowledge tools</p><h3>5. GenAI Integration with JIRA/Confluence</h3><p class="description">A Streamlit demonstration of GPT-assisted Confluence search, content generation, and publishing.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/GenAI%20integration%20with%20Confluence">Explore the project</a></div>
+				</article>
+				<article class="project-card">
+					<a class="project-image-link" href="https://app.powerbi.com/view?r=eyJrIjoiODhhNDMzNTAtNDA0Mi00NzY1LTgwMmQtMTdhYjU4ZTE1ZWUxIiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" aria-label="Open Geospatial Data Analysis dashboard"><img class="project-image" src="images/Playground.JPG" alt="Geospatial Power BI dashboard preview" loading="lazy" /></a>
+					<div class="project-card-body"><p class="project-type">Power BI · Geospatial analytics</p><h3>6. Geospatial Data Analysis</h3><p class="description">An Edmonton playground mapping demo for comparing locations within selected distances of points of interest across zones.</p><a class="project-link" href="https://app.powerbi.com/view?r=eyJrIjoiODhhNDMzNTAtNDA0Mi00NzY1LTgwMmQtMTdhYjU4ZTE1ZWUxIiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9">View the dashboard</a></div>
+				</article>
+				<article class="project-card">
+					<a class="project-image-link" href="https://app.powerbi.com/view?r=eyJrIjoiNjg4ZTc2YjItMzU4OS00NWU3LTgyZDItOTEwMTBjMjUwMzI4IiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" aria-label="Open NCDB collisions dashboard"><img class="project-image" src="images/NCDB.JPG" alt="NCDB collisions dashboard preview" loading="lazy" /></a>
+					<div class="project-card-body"><p class="project-type">Power BI · Public data</p><h3>7. NCDB Collisions Analysis</h3><p class="description">A dashboard based on Canada's open National Collision Database of police-reported collisions involving fatalities or injuries.</p><a class="project-link" href="https://app.powerbi.com/view?r=eyJrIjoiNjg4ZTc2YjItMzU4OS00NWU3LTgyZDItOTEwMTBjMjUwMzI4IiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9">View the dashboard</a></div>
+				</article>
+				<article class="project-card">
+					<a class="project-image-link" href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Langchain/Question_Langchain.ipynb" aria-label="Open Q&A Chatbot project"><img class="project-image" src="images/pic07.JPG" alt="Q&A chatbot project preview" loading="lazy" /></a>
+					<div class="project-card-body"><p class="project-type">Python · Language models</p><h3>8. Q&amp;A Chatbot using LLM</h3><p class="description">A basic demo using open-source language models, LangChain, Hugging Face, and Transformers to answer questions about a personal document.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Langchain/Question_Langchain.ipynb">Explore the project</a></div>
+				</article>
+				<article class="project-card">
+					<a class="project-image-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/National%20Collision%20Database_Analysis" aria-label="Open NCDB Jupyter analysis"><img class="project-image" src="images/pic04.JPG" alt="Jupyter analysis project preview" loading="lazy" /></a>
+					<div class="project-card-body"><p class="project-type">Jupyter Notebook · Data analysis</p><h3>9. Data Analysis in Jupyter Notebook</h3><p class="description">Exploratory analysis of the NCDB dataset, supporting the Power BI dashboard project.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/National%20Collision%20Database_Analysis">Explore the project</a></div>
+				</article>
+				<article class="project-card">
+					<a class="project-image-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Data%20Analysis%20Using%20SQL%20Server" aria-label="Open SQL Server data analysis"><img class="project-image" src="images/pic05.jpg" alt="SQL Server analysis project preview" loading="lazy" /></a>
+					<div class="project-card-body"><p class="project-type">SQL Server · Data analysis</p><h3>10. Data Analysis in SQL Server</h3><p class="description">Analysis of the NCDB dataset in SQL Server, also used to create the Power BI dashboard.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Data%20Analysis%20Using%20SQL%20Server">Explore the project</a></div>
+				</article>
+				<article class="project-card">
+					<a class="project-image-link" href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Detecting%20outliers%20using%20Z-Score/DetectingOutliers.ipynb" aria-label="Open Z-score outlier detection project"><img class="project-image" src="images/pic06.JPG" alt="Outlier detection project preview" loading="lazy" /></a>
+					<div class="project-card-body"><p class="project-type">Python · Data quality</p><h3>11. Outliers Detection using Z-Score</h3><p class="description">A synthetic sales-data demonstration of using Z-scores to identify unusually high or low values for further review.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Detecting%20outliers%20using%20Z-Score/DetectingOutliers.ipynb">Explore the project</a></div>
+				</article>
+			</div>
+		</section>
+
+		<section class="about" id="about" aria-labelledby="about-title">
+			<div><p class="section-kicker">Professional profile</p><h2 id="about-title">Thoughtful engineering. Useful outcomes.</h2></div>
+			<p>My work brings together data platforms, business intelligence, and analytical problem-solving. I value clear validation, dependable operations, collaboration with technical and business partners, and communicating results in a way that supports decisions. Demonstrations in this portfolio are clearly identified and use synthetic, open, or otherwise appropriate sample data.</p>
+		</section>
+	</main>
+
+	<footer class="site-footer" id="contact">
+		<div class="footer-inner"><p>Fawad Ahmed <span aria-hidden="true">·</span> Edmonton, Alberta</p><p><a href="mailto:fawad.ah@outlook.com">fawad.ah@outlook.com</a></p></div>
+	</footer>
+</body>
 </html>
