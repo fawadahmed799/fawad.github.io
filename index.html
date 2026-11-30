@@ -26,6 +26,7 @@
 						<h2>Projects</h2>
 						<p>Selected projects using SQL Server, Jupyter Notebook, Power BI, Python and related libraries. Demonstrations use open, hypothetical, or synthetic data where applicable to protect client information.</p>
 						<ol style="text-align: left;">
+							<li>Azure ML Synthetic Pipeline Demo</li>
 							<li>SSIS PowerShell Configuration Demo</li>
 							<li>SQL Server warehouse migration validation</li>
 							<li>Website availability checker</li>
@@ -41,58 +42,63 @@
 				</article>
 				<section>
 					<article style="width: 100%;">
-						<header><h2>1. SSIS PowerShell Configuration Demo</h2></header>
+						<header><h2>1. Azure ML Synthetic Pipeline Demo</h2></header>
+						<p>A reproducible synthetic data preparation and scoring workflow inspired by Azure Machine Learning pipeline concepts. The project validates 600 fixed-seed synthetic records, excludes deliberate invalid rows, applies train-only median imputation and scaling, reduces features with PCA, fits logistic regression on held-out records, and computes PCA reconstruction diagnostics. Outputs retain record identity and include data-quality, scoring, audit, and run-summary files. Azure object storage and cloud services are not connected.</p>
+						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Azure%20ML%20Synthetic%20Pipeline%20Demo" class="button">View the project</a></li></ul>
+					</article>
+					<article style="width: 100%;">
+						<header><h2>2. SSIS PowerShell Configuration Demo</h2></header>
 						<p>A sanitized, local-only PowerShell demonstration for processing SSIS project and package parameters and connection managers across DEV, SYST, UAT, and PROD configurations. Highlights include validating environment mappings before changes, dry-run planning by default, explicit apply to fictional local XML, and masked environment reports. The sample values and XML are fictional; it does not connect to SSISDB, deploy projects, or use production configuration.</p>
 						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/SSIS%20PowerShell%20Configuration%20Demo" class="button">View the project</a></li></ul>
 					</article>
 					<article style="width: 100%;">
-						<header><h2>2. SQL Server Warehouse Migration Validation</h2></header>
+						<header><h2>3. SQL Server Warehouse Migration Validation</h2></header>
 						<p>A migration-validation case study and reproducible synthetic reconciliation demo. Highlights include comparing source and target snapshots by row counts, business-key coverage, duplicates, nulls, and field values; tracking CDC-style insert, update, and delete events; and producing reason-coded exceptions for review. The professional context describes collaborative migration support; the public demo uses invented data and is not production code or a representation of employer-system results.</p>
 						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/SQL%20Server%20Warehouse%20Migration%20Validation" class="button">View the project</a></li></ul>
 					</article>
 					<article style="width: 100%;">
-						<header><h2>3. Website Availability Checker</h2></header>
+						<header><h2>4. Website Availability Checker</h2></header>
 						<p>A configurable, one-shot Python utility that checks selected public endpoints with bounded timeouts. Highlights include category or check-ID filters, UP/DOWN/ERROR status summaries, elapsed-time and HTTP-code reporting, optional JSON output, and mocked tests that make no network requests. This sanitized demo does not continuously poll or access private services.</p>
 						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Website%20Availability%20Checker" class="button">View the project</a></li></ul>
 					</article>
 					<article style="width: 100%;">
-						<header><h2>4. GenAI Integration with JIRA/Confluence</h2></header>
+						<header><h2>5. GenAI Integration with JIRA/Confluence</h2></header>
 						<a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/GenAI%20integration%20with%20Confluence" class="image fit"><img src="images/genai.JPG" alt="" /></a>
 						<p>This project demonstrates integrating OpenAI GPT models with Atlassian Confluence using a Streamlit UI. Users can query existing documentation, generate content from prompts, and publish generated content to Confluence pages.</p>
 						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/GenAI%20integration%20with%20Confluence" class="button">View the project</a></li></ul>
 					</article>
 					<article style="width: 100%;">
-						<header><h2>5. Geospatial Data Analysis</h2></header>
+						<header><h2>6. Geospatial Data Analysis</h2></header>
 						<a href="https://app.powerbi.com/view?r=eyJrIjoiODhhNDMzNTAtNDA0Mi00NzY1LTgwMmQtMTdhYjU4ZTE1ZWUxIiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" class="image fit"><img src="images/Playground.JPG" alt="" /></a>
 						<p>This Power BI demo maps Edmonton playgrounds and lets users compare locations within a selected distance of points of interest across zones.</p>
 						<ul class="actions special"><li><a href="https://app.powerbi.com/view?r=eyJrIjoiODhhNDMzNTAtNDA0Mi00NzY1LTgwMmQtMTdhYjU4ZTE1ZWUxIiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" class="button">View the Dashboard</a></li></ul>
 					</article>
 					<article style="width: 100%;">
-						<header><h2>6. NCDB Collisions Analysis — Power BI Dashboard</h2></header>
+						<header><h2>7. NCDB Collisions Analysis — Power BI Dashboard</h2></header>
 						<a href="https://app.powerbi.com/view?r=eyJrIjoiNjg4ZTc2YjItMzU4OS00NWU3LTgyZDItOTEwMTBjMjUwMzI4IiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" class="image fit"><img src="images/NCDB.JPG" alt="" /></a>
 						<p>This dashboard analyzes Canada's open National Collision Database, covering police-reported collisions involving fatalities or injuries.</p>
 						<ul class="actions special"><li><a href="https://app.powerbi.com/view?r=eyJrIjoiNjg4ZTc2YjItMzU4OS00NWU3LTgyZDItOTEwMTBjMjUwMzI4IiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" class="button">View the Dashboard</a></li></ul>
 					</article>
 					<article style="width: 100%;">
-						<header><h2>7. Q&amp;A Chatbot using LLM</h2></header>
+						<header><h2>8. Q&amp;A Chatbot using LLM</h2></header>
 						<a href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Langchain/Question_Langchain.ipynb" class="image fit"><img src="images/pic07.JPG" alt="" /></a>
 						<p>A basic Python demo using open-source language models, LangChain, Hugging Face, and Transformers to answer questions about a personal document.</p>
 						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Langchain/Question_Langchain.ipynb" class="button">View the project</a></li></ul>
 					</article>
 					<article style="width: 100%;">
-						<header><h2>8. Data Analysis in Jupyter Notebook</h2></header>
+						<header><h2>9. Data Analysis in Jupyter Notebook</h2></header>
 						<a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/National%20Collision%20Database_Analysis" class="image fit"><img src="images/pic04.JPG" alt="" /></a>
 						<p>Exploratory analysis of the NCDB dataset in Jupyter Notebook, supporting the Power BI dashboard project.</p>
 						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/National%20Collision%20Database_Analysis" class="button">View the project</a></li></ul>
 					</article>
 					<article style="width: 100%;">
-						<header><h2>9. Data Analysis in SQL Server</h2></header>
+						<header><h2>10. Data Analysis in SQL Server</h2></header>
 						<a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Data%20Analysis%20Using%20SQL%20Server" class="image fit"><img src="images/pic05.jpg" alt="" /></a>
 						<p>Analysis of the NCDB dataset in SQL Server, also used to create the Power BI dashboard.</p>
 						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Data%20Analysis%20Using%20SQL%20Server" class="button">View the project</a></li></ul>
 					</article>
 					<article style="width: 100%;">
-						<header><h2>10. Outliers detection using Z-score in Python</h2></header>
+						<header><h2>11. Outliers detection using Z-score in Python</h2></header>
 						<a href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Detecting%20outliers%20using%20Z-Score/DetectingOutliers.ipynb" class="image fit"><img src="images/pic06.JPG" alt="" /></a>
 						<p>A Python demonstration using synthetic sales data to flag unusually high or low values with Z-scores after data loading.</p>
 						<ul class="actions special"><li><a href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Detecting%20outliers%20using%20Z-Score/DetectingOutliers.ipynb" class="button">View the project</a></li></ul>
