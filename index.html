@@ -12,9 +12,7 @@
 			--ink: #172635;
 			--muted: #627181;
 			--navy: #101d2b;
-			--navy-soft: #1b2d3e;
 			--teal: #167c80;
-			--teal-light: #dcefee;
 			--gold: #d2a967;
 			--paper: #f5f7f8;
 			--white: #ffffff;
@@ -23,15 +21,7 @@
 		}
 		* { box-sizing: border-box; }
 		html { scroll-behavior: smooth; }
-		body {
-			margin: 0;
-			background: var(--paper);
-			color: var(--ink);
-			font-family: Inter, "Segoe UI", Arial, sans-serif;
-			font-size: 16px;
-			line-height: 1.7;
-			-webkit-font-smoothing: antialiased;
-		}
+		body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inter, "Segoe UI", Arial, sans-serif; font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
 		a { color: inherit; }
 		.skip-link { position: absolute; left: -9999px; top: 0; z-index: 20; padding: .7rem 1rem; background: white; color: var(--ink); }
 		.skip-link:focus { left: 1rem; top: 1rem; }
@@ -52,7 +42,6 @@
 		.button:hover { transform: translateY(-2px); background: #a7e0da; }
 		.button.secondary { border-color: #607487; background: transparent; color: var(--white); }
 		.button.secondary:hover { border-color: #9cdbd4; background: rgba(255,255,255,.06); }
-		.hero-note { margin: 0; color: #adbdc9; font-size: .84rem; }
 		.content { padding: 66px 0 80px; }
 		.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 2rem; margin-bottom: 2rem; }
 		.section-kicker { margin: 0 0 .45rem; color: var(--teal); font-size: .75rem; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; }
@@ -74,10 +63,6 @@
 		.project-link { display: inline-flex; align-items: center; gap: .45rem; color: var(--teal); text-decoration: none; font-size: .84rem; font-weight: 800; }
 		.project-link::after { content: "→"; transition: transform .18s ease; }
 		.project-link:hover::after { transform: translateX(4px); }
-		.project-image { display: block; width: 100%; height: 190px; object-fit: cover; background: #e8edef; }
-		.project-image-link { display: block; overflow: hidden; }
-		.project-image-link img { transition: transform .3s ease; }
-		.project-card:hover .project-image-link img { transform: scale(1.025); }
 		.about { display: grid; grid-template-columns: .8fr 1.2fr; gap: 3rem; margin-top: 72px; padding: 2.2rem; border-radius: 6px; background: #eaf0f2; }
 		.about h2 { font-size: 2rem; }
 		.about p { margin: 0; color: #536474; }
@@ -182,31 +167,24 @@
 					</div>
 				</article>
 				<article class="project-card">
-					<a class="project-image-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/GenAI%20integration%20with%20Confluence" aria-label="Open GenAI Integration with JIRA/Confluence project"><img class="project-image" src="images/genai.JPG" alt="Project preview for GenAI integration" loading="lazy" /></a>
 					<div class="project-card-body"><p class="project-type">Generative AI · Knowledge tools</p><h3>5. GenAI Integration with JIRA/Confluence</h3><p class="description">A Streamlit demonstration of GPT-assisted Confluence search, content generation, and publishing.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/GenAI%20integration%20with%20Confluence">Explore the project</a></div>
 				</article>
 				<article class="project-card">
-					<a class="project-image-link" href="https://app.powerbi.com/view?r=eyJrIjoiODhhNDMzNTAtNDA0Mi00NzY1LTgwMmQtMTdhYjU4ZTE1ZWUxIiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" aria-label="Open Geospatial Data Analysis dashboard"><img class="project-image" src="images/Playground.JPG" alt="Geospatial Power BI dashboard preview" loading="lazy" /></a>
 					<div class="project-card-body"><p class="project-type">Power BI · Geospatial analytics</p><h3>6. Geospatial Data Analysis</h3><p class="description">An Edmonton playground mapping demo for comparing locations within selected distances of points of interest across zones.</p><a class="project-link" href="https://app.powerbi.com/view?r=eyJrIjoiODhhNDMzNTAtNDA0Mi00NzY1LTgwMmQtMTdhYjU4ZTE1ZWUxIiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9">View the dashboard</a></div>
 				</article>
 				<article class="project-card">
-					<a class="project-image-link" href="https://app.powerbi.com/view?r=eyJrIjoiNjg4ZTc2YjItMzU4OS00NWU3LTgyZDItOTEwMTBjMjUwMzI4IiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9" aria-label="Open NCDB collisions dashboard"><img class="project-image" src="images/NCDB.JPG" alt="NCDB collisions dashboard preview" loading="lazy" /></a>
 					<div class="project-card-body"><p class="project-type">Power BI · Public data</p><h3>7. NCDB Collisions Analysis</h3><p class="description">A dashboard based on Canada's open National Collision Database of police-reported collisions involving fatalities or injuries.</p><a class="project-link" href="https://app.powerbi.com/view?r=eyJrIjoiNjg4ZTc2YjItMzU4OS00NWU3LTgyZDItOTEwMTBjMjUwMzI4IiwidCI6IjJlMTA3YmZhLTc5ODYtNGI3Ni05ZDgzLWM4MjdjMTlhMGFkNyJ9">View the dashboard</a></div>
 				</article>
 				<article class="project-card">
-					<a class="project-image-link" href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Langchain/Question_Langchain.ipynb" aria-label="Open Q&A Chatbot project"><img class="project-image" src="images/pic07.JPG" alt="Q&A chatbot project preview" loading="lazy" /></a>
 					<div class="project-card-body"><p class="project-type">Python · Language models</p><h3>8. Q&amp;A Chatbot using LLM</h3><p class="description">A basic demo using open-source language models, LangChain, Hugging Face, and Transformers to answer questions about a personal document.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Langchain/Question_Langchain.ipynb">Explore the project</a></div>
 				</article>
 				<article class="project-card">
-					<a class="project-image-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/National%20Collision%20Database_Analysis" aria-label="Open NCDB Jupyter analysis"><img class="project-image" src="images/pic04.JPG" alt="Jupyter analysis project preview" loading="lazy" /></a>
 					<div class="project-card-body"><p class="project-type">Jupyter Notebook · Data analysis</p><h3>9. Data Analysis in Jupyter Notebook</h3><p class="description">Exploratory analysis of the NCDB dataset, supporting the Power BI dashboard project.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/National%20Collision%20Database_Analysis">Explore the project</a></div>
 				</article>
 				<article class="project-card">
-					<a class="project-image-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Data%20Analysis%20Using%20SQL%20Server" aria-label="Open SQL Server data analysis"><img class="project-image" src="images/pic05.jpg" alt="SQL Server analysis project preview" loading="lazy" /></a>
 					<div class="project-card-body"><p class="project-type">SQL Server · Data analysis</p><h3>10. Data Analysis in SQL Server</h3><p class="description">Analysis of the NCDB dataset in SQL Server, also used to create the Power BI dashboard.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Data%20Analysis%20Using%20SQL%20Server">Explore the project</a></div>
 				</article>
 				<article class="project-card">
-					<a class="project-image-link" href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Detecting%20outliers%20using%20Z-Score/DetectingOutliers.ipynb" aria-label="Open Z-score outlier detection project"><img class="project-image" src="images/pic06.JPG" alt="Outlier detection project preview" loading="lazy" /></a>
 					<div class="project-card-body"><p class="project-type">Python · Data quality</p><h3>11. Outliers Detection using Z-Score</h3><p class="description">A synthetic sales-data demonstration of using Z-scores to identify unusually high or low values for further review.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/blob/main/Detecting%20outliers%20using%20Z-Score/DetectingOutliers.ipynb">Explore the project</a></div>
 				</article>
 			</div>
