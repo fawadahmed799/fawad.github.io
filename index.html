@@ -36,6 +36,11 @@
 		.expertise div { padding:1.2rem 1.3rem; background:var(--white); }
 		.expertise strong { display:block; }
 		.expertise span { display:block; color:var(--muted); font-size:.78rem; }
+		.skills-section { margin:0 0 62px; }
+		.skills-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+		.skill-group { padding:1.35rem 1.45rem; border:1px solid var(--line); border-radius:6px; background:var(--white); }
+		.skill-group h3 { margin:0 0 .45rem; color:var(--ink); font-size:1rem; }
+		.skill-group p { margin:0; color:#526170; font-size:.91rem; }
 		.project-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.15rem; }
 		.project-card { min-width:0; border:1px solid var(--line); border-top:3px solid var(--teal); border-radius:6px; background:var(--white); box-shadow:0 6px 20px rgba(16,29,43,.035); }
 		.project-card-body { padding:1.5rem 1.55rem 1.45rem; }
@@ -58,7 +63,7 @@
 			.section-heading { display:block; }
 			.section-intro { margin-top:.8rem; }
 			.expertise { grid-template-columns:repeat(2,1fr); }
-			.project-grid { grid-template-columns:1fr; }
+			.skills-grid,.project-grid { grid-template-columns:1fr; }
 			.about { grid-template-columns:1fr; gap:1rem; margin-top:54px; }
 		}
 		@media(max-width:460px) {
@@ -70,11 +75,19 @@
 </head>
 <body>
 	<header class="site-header" id="top">
-		<div class="nav-wrap"><a class="brand" href="#top">Fawad Ahmed <span>/ Data &amp; BI</span></a><nav class="nav-links" aria-label="Main navigation"><a href="#expertise">Expertise</a><a href="#projects">Selected work</a><a href="#about">Profile</a><a href="#contact">Contact</a></nav></div>
+		<div class="nav-wrap"><a class="brand" href="#top">Fawad Ahmed <span>/ Data &amp; BI</span></a><nav class="nav-links" aria-label="Main navigation"><a href="#expertise">Expertise</a><a href="#skills">Skills</a><a href="#projects">Selected work</a><a href="#about">Profile</a><a href="#contact">Contact</a></nav></div>
 		<div class="hero"><p class="eyebrow">Senior Data &amp; Business Intelligence Professional</p><h1>Building trusted data foundations for better decisions.</h1><p class="hero-copy">I work across data warehousing, ETL, analytics, and reporting—helping teams turn complex data into dependable information. My portfolio brings together practical demonstrations and case studies in BI, data quality, automation, and applied machine learning.</p><div class="hero-actions"><a class="button" href="#projects">Explore selected work</a><a class="button secondary" href="mailto:fawad.ah@outlook.com">Get in touch</a></div></div>
 	</header>
 	<main class="content" id="main">
 		<section id="expertise"><div class="section-heading"><div><p class="section-kicker">What I bring</p><h2>From data platform to insight</h2></div><p class="section-intro">A practical, end-to-end perspective: understand the data, make the process reliable, and deliver results people can use.</p></div><div class="expertise"><div><strong>Data warehousing</strong><span>SQL Server · dimensional data · migration support</span></div><div><strong>ETL &amp; automation</strong><span>Data movement · scheduled processing · PowerShell</span></div><div><strong>Business intelligence</strong><span>Power BI · reporting · decision support</span></div><div><strong>Analytics &amp; quality</strong><span>Python · validation · reproducible workflows</span></div></div></section>
+		<section class="skills-section" id="skills" aria-labelledby="skills-title"><div class="section-heading"><div><p class="section-kicker">Capabilities</p><h2 id="skills-title">Skills matrix</h2></div><p class="section-intro">Core tools and practices reflected in my portfolio and professional experience.</p></div><div class="skills-grid">
+			<div class="skill-group"><h3>Data platforms &amp; warehousing</h3><p>SQL Server · Data warehousing · CDC concepts · Data migration validation</p></div>
+			<div class="skill-group"><h3>ETL &amp; automation</h3><p>SSIS · SQL Agent · PowerShell · Environment configuration · Batch processing</p></div>
+			<div class="skill-group"><h3>Business intelligence &amp; reporting</h3><p>Power BI · Dashboard development · Reporting sources · Data visualization</p></div>
+			<div class="skill-group"><h3>Programming &amp; analytics</h3><p>Python · Jupyter Notebook · pandas · scikit-learn · Data quality checks · Statistical analysis</p></div>
+			<div class="skill-group"><h3>Machine learning</h3><p>Azure Machine Learning concepts · Data preparation · PCA · Model scoring · Reproducible workflows</p></div>
+			<div class="skill-group"><h3>Delivery &amp; collaboration</h3><p>Requirements analysis · Stakeholder coordination · Validation planning · Technical documentation</p></div>
+		</div></section>
 		<section id="projects"><div class="section-heading"><div><p class="section-kicker">Portfolio</p><h2>Selected work</h2></div><p class="section-intro">Examples of data engineering, operational automation, analytics, and reporting.</p></div><div class="project-grid">
 			<article class="project-card"><div class="project-card-body"><p class="project-type">Machine learning · Synthetic demonstration</p><h3>1. Azure ML Synthetic Pipeline Demo</h3><p class="description">A reproducible synthetic data preparation and scoring workflow inspired by Azure Machine Learning pipeline concepts. It validates fixed-seed synthetic records, separates invalid rows, applies train-only imputation and scaling, uses PCA and logistic regression for demonstration scoring, and computes reconstruction diagnostics. The workflow writes locally and does not connect to Azure or cloud storage.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/Azure%20ML%20Synthetic%20Pipeline%20Demo">Explore the project</a></div></article>
 			<article class="project-card"><div class="project-card-body"><p class="project-type">Data integration · PowerShell</p><h3>2. SSIS PowerShell Configuration Demo</h3><p class="description">A sanitized, local-only demonstration for processing SSIS project and package parameters and connection managers across DEV, SYST, UAT, and PROD configurations. It includes pre-validation, dry-run planning, explicit apply to fictional XML, and masked reports.</p><a class="project-link" href="https://github.com/fawadahmed799/Data-Analysis/tree/main/SSIS%20PowerShell%20Configuration%20Demo">Explore the project</a></div></article>
